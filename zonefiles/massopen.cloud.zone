@@ -67,6 +67,10 @@ ocp.massopen.cloud.	300	IN	NS	ns-578.awsdns-08.net.
 ocp.massopen.cloud.	300	IN	NS	ns-1303.awsdns-34.org.
 ocp.massopen.cloud.	300	IN	NS	ns-1833.awsdns-37.co.uk.
 osticket.massopen.cloud.	120	IN	CNAME	dl.supportsystem.com.
+se.massopen.cloud.	172800	IN	NS	ns-52.awsdns-06.com.
+se.massopen.cloud.	172800	IN	NS	ns-1017.awsdns-63.net.
+se.massopen.cloud.	172800	IN	NS	ns-1051.awsdns-03.org.
+se.massopen.cloud.	172800	IN	NS	ns-1565.awsdns-03.co.uk.
 sso.massopen.cloud.	300	IN	CNAME	k8s-keycloak-keycloak-da7c2b43d9-1362855976.us-east-1.elb.amazonaws.com.
 _3e553fea7e6e1eccc56ab0a502c8fb2e.sso.massopen.cloud.	300	IN	CNAME	_a85b9d125104a75711763e4faeed305a.jkddzztszm.acm-validations.aws.
 status.massopen.cloud.	120	IN	CNAME	cci-moc.github.io.
