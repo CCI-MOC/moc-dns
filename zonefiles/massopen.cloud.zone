@@ -81,3 +81,4 @@ tang.massopen.cloud.	120	IN	A	172.16.1.1
 time.massopen.cloud.	300	IN	A	129.10.5.1
 www.massopen.cloud.	0	IN	CNAME	massopen.cloud.
 gpu1.oac.massopen.cloud.	300	IN	A	129.10.5.108
+s3.hub.se.massopen.cloud.	300	IN	A	172.30.0.53
